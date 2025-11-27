@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Москитные сетки — Визитка</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Москитные сетки</h1>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <div class="hero-content">
+      <h2>Защитите дом от насекомых с помощью простых и эффективных москитных сеток</h2>
+      <p>Мы проектируем и устанавливаем москитные сетки под любые окна и балконы. Гарантия качества и быстрые сроки установки.</p>
+      <a href="#contact" class="btn">Заказать звонок</a>
+    </div>
+  </section>
+
+  <section id="services" class="container section">
+    <h2>Наши услуги</h2>
+    <ul class="services-grid">
+      <li>
+        <strong>Москитные рамы на окнах</strong>
+        <p>Разнообразие типов рамы под ваш интерьер: пластиковые, алюминиевые, запатентованные профили.</p>
+      </li>
+      <li>
+        <strong>Решётки на двери-купе и балконы</strong>
+        <p>Глухие и раздвижные решения с безупречной вентиляцией и защитой от насекомых.</p>
+      </li>
+      <li>
+        <strong>Ремонт и обслуживание</strong>
+        <p>Замена сетки, регулировка фурнитуры, герметизация</p>
+      </li>
+      <li>
+        <strong>Индивидуальный проект под окна любых размеров</strong>
+        <p>Замеры на объекте, точная настройка под ваши параметры.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="portfolio" class="container section">
+    <h2>Портфолио</h2>
+    <div class="portfolio-grid">
+      <div class="card">
+        <img src="img/5b2b963f2aecd624ae15b052.jpg" alt="Установка москитной сетки на окно" />
+        <div class="card-body">
+          <h3>Окна в квартирe</h3>
+          <p>Прозрачная сетка, минималистичный профиль.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/1681108684196_bulletin.jpeg" alt="Балконная москитная сетка" />
+        <div class="card-body">
+          <h3>Балкон</h3>
+          <p>Раздвижная система, без перекрытия пространства.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/moskitnaya-setka-balkon.jpg" alt="Лоджия с москитной сеткой" />
+        <div class="card-body">
+          <h3>Лоджия</h3>
+          <p>Защита без ухудшения освещенности.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container section">
+    <h2>О нас</h2>
+    <p>Компания «Москитные сетки» специализируется на изготовлении и монтаже москитных сеток под любые типы окон и дверей. Работаем по всей территории города и ближайших районов. Гарантия качества на материалы и работу — 12 месяцев.</p>
+  </section>
+
+  <section id="contact" class="container section">
+    <div class="contact-section">
+      <div>
+        <h2>Связаться с нами</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" required minlength="2" placeholder="Иван">
+            <span class="error" aria-live="polite" id="nameError"></span>
+          </div>
+          <div class="form-row">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" required pattern="^\\+?\\d[\\d\\s\\-()]{6,}$" placeholder="+7 912 345-67-89">
+            <span class="error" aria-live="polite" id="phoneError"></span>
+          </div>
+          <div class="form-row">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" required minlength="10" placeholder="Опишите задачу..."></textarea>
+            <span class="error" aria-live="polite" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn">Отправить</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <p><strong>Телефон:</strong> +7 (495) 123-45-67</p>
+        <p><strong>Email:</strong> info@mosk-net.ru</p>
+        <p><strong>Адрес:</strong> г. Москва, ул. Примерная, д. 1</p>
+        <div class="map-placeholder" aria-label="Карта">
+          <span>Карта на месте</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer container">
+    <p>&copy; 2025 Москитные сетки. Все права защищены.</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
